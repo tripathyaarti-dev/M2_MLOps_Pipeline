@@ -1,4 +1,4 @@
-# MLOps Pipeline Module 2 - Telecom Churn Prediction
+# MLOps Pipeline Module 2 - Telecom Churn Predictions
 
 From manual to production tools. Every concept built from scratch in Module 1
 is now replaced with its production counterpart.
